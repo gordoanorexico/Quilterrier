@@ -19,3 +19,15 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# Mantener la actividad de la alarma para que el sistema la encuentre por nombre
+-keep class com.quilterrier.app.ui.screens.AlarmTaskPopupActivity { *; }
+
+# Mantener los modelos de datos y DAOs (necesarios para que la alarma lea la DB en release)
+-keep class com.quilterrier.app.data.** { *; }
+
+# Mantener los componentes de notificación
+-keep class com.quilterrier.app.notification.** { *; }
+
+# Mantener clases de soporte de AndroidX que manejan notificaciones
+-keep class androidx.core.app.NotificationCompat** { *; }

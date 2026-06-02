@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Exposes all of filesDir (and subdirectories like attachments/) via FileProvider -->
+    <files-path name="internal_files" path="." />
+</paths>
