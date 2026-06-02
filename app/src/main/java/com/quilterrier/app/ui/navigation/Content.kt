@@ -16,10 +16,8 @@
 
 package com.quilterrier.app.ui.navigation
 
-import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.WindowInsetsSides
@@ -34,10 +32,9 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Camera
-import androidx.compose.material.icons.filled.Face
-import androidx.compose.material.icons.filled.Home
-import androidx.compose.material3.Button
+import androidx.compose.material.icons.filled.CalendarMonth
+import androidx.compose.material.icons.filled.History
+import androidx.compose.material.icons.filled.Pets
 import androidx.compose.material3.Icon
 import androidx.compose.material3.ListItem
 import androidx.compose.material3.NavigationBar
@@ -48,12 +45,9 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -156,9 +150,9 @@ data class NavBarItem(
 )
 
 val NAV_ITEMS = listOf(
-    NavBarItem(RouteA, Icons.Default.Home, "Route A"),
-    NavBarItem(RouteB, Icons.Default.Face, "Route B"),
-    NavBarItem(RouteC, Icons.Default.Camera, "Route C"),
+    NavBarItem(RouteA, Icons.Default.CalendarMonth, "Calendario"),
+    NavBarItem(RouteB, Icons.Default.History, "Eventos"),
+    NavBarItem(RouteC, Icons.Default.Pets, "Mascotas"),
 )
 
 @Composable
@@ -184,7 +178,7 @@ fun NavBar(navBarItems: List<NavBarItem>, topLevelRoute: NavKey, onNavItemClick:
                     )
                 },
                 label = {
-                    Text(item.description)
+                    //Text(item.description)
                 })
         }
     }
