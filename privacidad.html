@@ -1,138 +1,89 @@
-<!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de privacidad — Quilterrier</title>
-<link rel="icon" href="icon.png">
-<link rel="alternate" hreflang="en" href="en/privacy.html">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<header class="topbar">
-  <div class="wrap">
-    <a class="brand" href="./"><img src="icon.png" alt="">Quilterrier</a>
-    <span class="spacer"></span>
-    <a class="pill" href="en/privacy.html" hreflang="en" lang="en">English</a>
-  </div>
-</header>
-
-<main class="wrap narrow doc">
-  <h1>Política de privacidad</h1>
-  <p class="updated">Última actualización: 1 de diciembre de 2026</p>
-
-  <p>Esta política explica qué datos maneja la app <strong>Quilterrier</strong> para Android, para qué los usa, con quién los comparte y cómo puedes eliminarlos. Quilterrier es una app desarrollada de forma independiente. Si tienes preguntas, escríbenos a <a href="mailto:quilterrier.dev@gmail.com">quilterrier.dev@gmail.com</a>.</p>
-
-  <div class="summary">
-    <div>Sin cuenta, tus registros se quedan en tu teléfono.</div>
-    <div>No hay publicidad ni rastreo publicitario.</div>
-    <div>No vendemos ni alquilamos tus datos.</div>
-    <div>Puedes eliminar tu cuenta y tus datos cuando quieras.</div>
-  </div>
-
-  <h2>1. Si usas la app sin cuenta</h2>
-  <p>Crear una cuenta es opcional. Sin cuenta, todo lo que registras (mascotas, tareas, eventos, gastos, fotos, etc.) se guarda solo en tu dispositivo y no lo recibimos. Aun así, la app envía:</p>
-  <ul>
-    <li><strong>Informes de fallos</strong> a Firebase Crashlytics (Google) cuando la app se cierra inesperadamente: modelo del dispositivo, versión de Android y de la app, y el detalle técnico del error. No incluyen lo que registras en la app.</li>
-    <li><strong>Consultas a Google Play</strong> para saber si hay una versión nueva de la app.</li>
-  </ul>
-  <p>Si tienes activada la copia de seguridad de Android, el sistema puede respaldar los datos de la app en tu cuenta de Google. Esa copia la gestiona Google según tu configuración, y nosotros no tenemos acceso a ella.</p>
-
-  <h2>2. Datos que recopilamos si creas una cuenta</h2>
-  <p>Con una cuenta, la app sincroniza tus datos con nuestros servidores para que estén en todos tus dispositivos y puedas compartirlos con quien elijas.</p>
-  <div class="table-scroll">
-  <table>
-    <thead><tr><th>Tipo</th><th>Qué datos</th></tr></thead>
-    <tbody>
-      <tr><td>Cuenta</td><td>Correo electrónico, nombre, foto de perfil, número de teléfono (opcional) e identificador de usuario. Si entras con Google, recibimos de Google tu nombre, correo y foto. Las contraseñas las gestiona el servicio de autenticación y nunca las vemos.</td></tr>
-      <tr><td>Contenido que registras</td><td>Mascotas (nombre, especie, fechas, fotos, peso, esterilización, alergias, diagnósticos y tratamientos), tareas, eventos, gastos y compras, consumo de comida y medicamentos, contadores y metas, productos, categorías y la configuración que se sincroniza (moneda, unidades, formato de fecha, inicio de semana).</td></tr>
-      <tr><td>Paseos</td><td>Hora de inicio y término, tiempo activo, pasos y distancia, medidos con el sensor de actividad del teléfono. <strong>No registramos tu ubicación</strong> ni la ruta del paseo.</td></tr>
-      <tr><td>Datos de otras personas que agregas</td><td>Contactos y lugares de tu directorio (por ejemplo, el nombre, teléfono y dirección de una veterinaria), y los contactos de cada mascota. Ingrésalos solo si tienes derecho a hacerlo.</td></tr>
-      <tr><td>Archivos (Pro)</td><td>Documentos y fotos que adjuntas a tareas, eventos y productos, como recetas, exámenes o boletas.</td></tr>
-      <tr><td>Dispositivo</td><td>Token de notificaciones de Firebase Cloud Messaging, un identificador de instalación de la app y la versión de la app, para enviar avisos de sincronización a tus otros dispositivos.</td></tr>
-      <tr><td>Compras</td><td>Estado de tu suscripción Pro (si está activa y hasta cuándo). El pago lo procesa Google Play: nunca recibimos los datos de tu tarjeta.</td></tr>
-      <tr><td>Diagnóstico</td><td>Informes de fallos de Crashlytics, como en el punto 1.</td></tr>
-    </tbody>
-  </table>
-  </div>
-
-  <h2>3. Lo que no recopilamos</h2>
-  <ul>
-    <li>Tu ubicación.</li>
-    <li>Los contactos de tu teléfono (la app no tiene acceso a ellos).</li>
-    <li>El identificador de publicidad del dispositivo.</li>
-    <li>El registro de diagnóstico de la app y las fichas médicas en PDF: se guardan en tu teléfono y salen de él solo si tú decides compartirlos.</li>
-  </ul>
-
-  <h2>4. Para qué usamos los datos</h2>
-  <ul>
-    <li>Hacer funcionar la app: guardar, sincronizar y mostrar tu información en tus dispositivos.</li>
-    <li>Compartir el cuidado con las personas que tú invitas a un espacio compartido, y traspasar una mascota cuando tú lo pides.</li>
-    <li>Enviar recordatorios y avisos (los recordatorios se programan en el propio teléfono).</li>
-    <li>Gestionar tu cuenta y tu suscripción Pro.</li>
-    <li>Detectar y corregir fallos.</li>
-  </ul>
-  <p>No usamos tus datos para publicidad, no creamos perfiles de marketing y no los vendemos.</p>
-
-  <h2>5. Con quién se comparten</h2>
-  <h3>Proveedores que procesan datos por cuenta nuestra</h3>
-  <ul>
-    <li><strong>Supabase</strong>: base de datos, autenticación y almacenamiento de fotos y archivos.</li>
-    <li><strong>Google Firebase</strong>: Cloud Messaging (avisos de sincronización) y Crashlytics (informes de fallos).</li>
-    <li><strong>Google</strong>: inicio de sesión con Google, Google Play (descargas, pagos y actualizaciones).</li>
-    <li><strong>RevenueCat</strong>: verificación de la suscripción Pro. Recibe tu identificador de usuario y tus compras en Google Play, pero no tu correo ni el contenido de la app.</li>
-  </ul>
-  <h3>Personas que tú eliges</h3>
-  <ul>
-    <li><strong>Espacios compartidos</strong>: los miembros de un espacio ven las mascotas, productos, contactos y registros de ese espacio, y también tu nombre, foto, correo y teléfono (si lo agregaste), y quién completó o pagó cada cosa.</li>
-    <li><strong>Traspaso de una mascota</strong>: quien la recibe obtiene la mascota con su historial, y los productos, contactos y categorías que usa.</li>
-  </ul>
-  <h3>Obligaciones legales</h3>
-  <p>Podemos divulgar datos si la ley lo exige o para responder a una orden de una autoridad competente.</p>
-
-  <h2>6. Seguridad</h2>
-  <ul>
-    <li>Todo se transmite cifrado (HTTPS).</li>
-    <li>El acceso a cada dato se limita en el servidor a su dueño y a los miembros del espacio al que pertenece.</li>
-    <li>Los archivos adjuntos se guardan en un almacenamiento privado y se descargan solo cuando los abres.</li>
-  </ul>
-  <p>Los servidores de nuestros proveedores pueden estar fuera de tu país.</p>
-
-  <h2>7. Cuánto tiempo guardamos los datos</h2>
-  <ul>
-    <li>Mientras tu cuenta exista, o hasta que borres los datos.</li>
-    <li>Lo que eliminas va a la papelera y se borra para siempre a los 30 días. En el servidor se borra a más tardar a los 37 días.</li>
-    <li>Las invitaciones vencen a los 7 días y las ofertas de traspaso a los 14 días. Las notificaciones de la app se borran a los 30 días después de leerlas, y todas a los 90 días.</li>
-    <li>Las fotos y archivos que ya no usa ningún registro se borran después de 7 días.</li>
-    <li>Las cuentas sin datos ni uso por 30 días se eliminan automáticamente.</li>
-    <li>Los informes de fallos se conservan hasta 90 días en Firebase.</li>
-  </ul>
-
-  <h2>8. Tus derechos y cómo eliminar tus datos</h2>
-  <ul>
-    <li><strong>Acceso y copia</strong>: exporta un respaldo completo desde la app (Cuenta → Respaldo y Exportar).</li>
-    <li><strong>Corrección</strong>: edita cualquier dato, incluido tu perfil, desde la app.</li>
-    <li><strong>Eliminación</strong>: borra registros sueltos o tu cuenta completa. Encontrarás los pasos en <a href="eliminar-cuenta.html">Eliminar cuenta o datos</a>.</li>
-  </ul>
-  <p>También puedes ejercer estos derechos escribiendo a <a href="mailto:quilterrier.dev@gmail.com">quilterrier.dev@gmail.com</a> desde el correo de tu cuenta.</p>
-
-  <h2>9. Menores de edad</h2>
-  <p>Quilterrier no está dirigida a menores de 13 años y no recopilamos conscientemente datos de ellos. Si crees que un menor nos dio datos, escríbenos y los eliminaremos.</p>
-
-  <h2>10. Cambios en esta política</h2>
-  <p>Si cambiamos esta política, actualizaremos la fecha de arriba. Si el cambio es importante, también te avisaremos en la app.</p>
-</main>
-
-<footer>
-  <div class="wrap">
-    <nav>
-      <a href="./">Inicio</a>
-      <a href="terminos.html">Términos de servicio</a>
-      <a href="eliminar-cuenta.html">Eliminar cuenta o datos</a>
-      <a href="mailto:quilterrier.dev@gmail.com">quilterrier.dev@gmail.com</a>
-    </nav>
-    © 2026 Quilterrier
-  </div>
-</footer>
-</body>
-</html>
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Política de privacidad — Quilterrier</title><link rel="icon" href="/Quilterrier/icon.png"><link rel="alternate" hreflang="en" href="/Quilterrier/en/privacy"><link rel="stylesheet" href="/Quilterrier/_astro/Base.D2C8rYsJ.css"></head><body><header class="topbar"><div class="wrap"><a class="brand" href="/Quilterrier/"><img src="/Quilterrier/icon.png" alt="">Quilterrier</a><span class="spacer"></span><a class="pill" href="/Quilterrier/en/privacy" hreflang="en" lang="en">English</a></div></header><main class="wrap narrow doc"><h1>Política de privacidad</h1><p class="updated">Última actualización: 1 de diciembre de 2026</p><p>Esta política explica qué datos maneja la app <strong>Quilterrier</strong> para Android, para qué los usa, con quién los comparte y cómo puedes eliminarlos. Quilterrier es una app desarrollada de forma independiente. Si tienes preguntas, escríbenos a <a href="mailto:quilterrier.dev@gmail.com">quilterrier.dev@gmail.com</a>.</p>
+<div class="summary">
+<div>Sin cuenta, tus registros se quedan en tu teléfono.</div>
+<div>No hay publicidad ni rastreo publicitario.</div>
+<div>No vendemos ni alquilamos tus datos.</div>
+<div>Puedes eliminar tu cuenta y tus datos cuando quieras.</div></div>
+<h2 id="1-si-usas-la-app-sin-cuenta">1. Si usas la app sin cuenta</h2>
+<p>Crear una cuenta es opcional. Sin cuenta, todo lo que registras (mascotas, tareas, eventos, gastos, fotos, etc.) se guarda solo en tu dispositivo y no lo recibimos. Aun así, la app envía:</p>
+<ul>
+<li><strong>Informes de fallos</strong> a Firebase Crashlytics (Google) cuando la app se cierra inesperadamente: modelo del dispositivo, versión de Android y de la app, y el detalle técnico del error. No incluyen lo que registras en la app.</li>
+<li><strong>Consultas a Google Play</strong> para saber si hay una versión nueva de la app.</li>
+</ul>
+<p>Si tienes activada la copia de seguridad de Android, el sistema puede respaldar los datos de la app en tu cuenta de Google. Esa copia la gestiona Google según tu configuración, y nosotros no tenemos acceso a ella.</p>
+<h2 id="2-datos-que-recopilamos-si-creas-una-cuenta">2. Datos que recopilamos si creas una cuenta</h2>
+<p>Con una cuenta, la app sincroniza tus datos con nuestros servidores para que estén en todos tus dispositivos y puedas compartirlos con quien elijas.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr><th>Tipo</th><th>Qué datos</th></tr>
+</thead>
+<tbody>
+<tr><td>Cuenta</td><td>Correo electrónico, nombre, foto de perfil, número de teléfono (opcional) e identificador de usuario. Si entras con Google, recibimos de Google tu nombre, correo y foto. Las contraseñas las gestiona el servicio de autenticación y nunca las vemos.</td></tr>
+<tr><td>Contenido que registras</td><td>Mascotas (nombre, especie, fechas, fotos, peso, esterilización, alergias, diagnósticos y tratamientos), tareas, eventos, gastos y compras, consumo de comida y medicamentos, contadores y metas, productos, categorías y la configuración que se sincroniza (moneda, unidades, formato de fecha, inicio de semana).</td></tr>
+<tr><td>Paseos</td><td>Hora de inicio y término, tiempo activo, pasos y distancia, medidos con el sensor de actividad del teléfono. <strong>No registramos tu ubicación</strong> ni la ruta del paseo.</td></tr>
+<tr><td>Datos de otras personas que agregas</td><td>Contactos y lugares de tu directorio (por ejemplo, el nombre, teléfono y dirección de una veterinaria), y los contactos de cada mascota. Ingrésalos solo si tienes derecho a hacerlo.</td></tr>
+<tr><td>Archivos (Pro)</td><td>Documentos y fotos que adjuntas a tareas, eventos y productos, como recetas, exámenes o boletas.</td></tr>
+<tr><td>Dispositivo</td><td>Token de notificaciones de Firebase Cloud Messaging, un identificador de instalación de la app y la versión de la app, para enviar avisos de sincronización a tus otros dispositivos.</td></tr>
+<tr><td>Compras</td><td>Estado de tu suscripción Pro (si está activa y hasta cuándo). El pago lo procesa Google Play: nunca recibimos los datos de tu tarjeta.</td></tr>
+<tr><td>Diagnóstico</td><td>Informes de fallos de Crashlytics, como en el punto 1.</td></tr>
+</tbody>
+</table></div>
+<h2 id="3-lo-que-no-recopilamos">3. Lo que no recopilamos</h2>
+<ul>
+<li>Tu ubicación.</li>
+<li>Los contactos de tu teléfono (la app no tiene acceso a ellos).</li>
+<li>El identificador de publicidad del dispositivo.</li>
+<li>El registro de diagnóstico de la app y las fichas médicas en PDF: se guardan en tu teléfono y salen de él solo si tú decides compartirlos.</li>
+</ul>
+<h2 id="4-para-qué-usamos-los-datos">4. Para qué usamos los datos</h2>
+<ul>
+<li>Hacer funcionar la app: guardar, sincronizar y mostrar tu información en tus dispositivos.</li>
+<li>Compartir el cuidado con las personas que tú invitas a un espacio compartido, y traspasar una mascota cuando tú lo pides.</li>
+<li>Enviar recordatorios y avisos (los recordatorios se programan en el propio teléfono).</li>
+<li>Gestionar tu cuenta y tu suscripción Pro.</li>
+<li>Detectar y corregir fallos.</li>
+</ul>
+<p>No usamos tus datos para publicidad, no creamos perfiles de marketing y no los vendemos.</p>
+<h2 id="5-con-quién-se-comparten">5. Con quién se comparten</h2>
+<h3 id="proveedores-que-procesan-datos-por-cuenta-nuestra">Proveedores que procesan datos por cuenta nuestra</h3>
+<ul>
+<li><strong>Supabase</strong>: base de datos, autenticación y almacenamiento de fotos y archivos.</li>
+<li><strong>Google Firebase</strong>: Cloud Messaging (avisos de sincronización) y Crashlytics (informes de fallos).</li>
+<li><strong>Google</strong>: inicio de sesión con Google, Google Play (descargas, pagos y actualizaciones).</li>
+<li><strong>RevenueCat</strong>: verificación de la suscripción Pro. Recibe tu identificador de usuario y tus compras en Google Play, pero no tu correo ni el contenido de la app.</li>
+</ul>
+<h3 id="personas-que-tú-eliges">Personas que tú eliges</h3>
+<ul>
+<li><strong>Espacios compartidos</strong>: los miembros de un espacio ven las mascotas, productos, contactos y registros de ese espacio, y también tu nombre, foto, correo y teléfono (si lo agregaste), y quién completó o pagó cada cosa.</li>
+<li><strong>Traspaso de una mascota</strong>: quien la recibe obtiene la mascota con su historial, y los productos, contactos y categorías que usa.</li>
+</ul>
+<h3 id="obligaciones-legales">Obligaciones legales</h3>
+<p>Podemos divulgar datos si la ley lo exige o para responder a una orden de una autoridad competente.</p>
+<h2 id="6-seguridad">6. Seguridad</h2>
+<ul>
+<li>Todo se transmite cifrado (HTTPS).</li>
+<li>El acceso a cada dato se limita en el servidor a su dueño y a los miembros del espacio al que pertenece.</li>
+<li>Los archivos adjuntos se guardan en un almacenamiento privado y se descargan solo cuando los abres.</li>
+</ul>
+<p>Los servidores de nuestros proveedores pueden estar fuera de tu país.</p>
+<h2 id="7-cuánto-tiempo-guardamos-los-datos">7. Cuánto tiempo guardamos los datos</h2>
+<ul>
+<li>Mientras tu cuenta exista, o hasta que borres los datos.</li>
+<li>Lo que eliminas va a la papelera y se borra para siempre a los 30 días. En el servidor se borra a más tardar a los 37 días.</li>
+<li>Las invitaciones vencen a los 7 días y las ofertas de traspaso a los 14 días. Las notificaciones de la app se borran a los 30 días después de leerlas, y todas a los 90 días.</li>
+<li>Las fotos y archivos que ya no usa ningún registro se borran después de 7 días.</li>
+<li>Las cuentas sin datos ni uso por 30 días se eliminan automáticamente.</li>
+<li>Los informes de fallos se conservan hasta 90 días en Firebase.</li>
+</ul>
+<h2 id="8-tus-derechos-y-cómo-eliminar-tus-datos">8. Tus derechos y cómo eliminar tus datos</h2>
+<ul>
+<li><strong>Acceso y copia</strong>: exporta un respaldo completo desde la app (Cuenta → Respaldo y Exportar).</li>
+<li><strong>Corrección</strong>: edita cualquier dato, incluido tu perfil, desde la app.</li>
+<li><strong>Eliminación</strong>: borra registros sueltos o tu cuenta completa. Encontrarás los pasos en <a href="eliminar-cuenta">Eliminar cuenta o datos</a>.</li>
+</ul>
+<p>También puedes ejercer estos derechos escribiendo a <a href="mailto:quilterrier.dev@gmail.com">quilterrier.dev@gmail.com</a> desde el correo de tu cuenta.</p>
+<h2 id="9-menores-de-edad">9. Menores de edad</h2>
+<p>Quilterrier no está dirigida a menores de 13 años y no recopilamos conscientemente datos de ellos. Si crees que un menor nos dio datos, escríbenos y los eliminaremos.</p>
+<h2 id="10-cambios-en-esta-política">10. Cambios en esta política</h2>
+<p>Si cambiamos esta política, actualizaremos la fecha de arriba. Si el cambio es importante, también te avisaremos en la app.</p>
+</main><footer><div class="wrap"><nav><a href="/Quilterrier/">Inicio</a><a href="/Quilterrier/terminos">Términos de servicio</a><a href="/Quilterrier/eliminar-cuenta">Eliminar cuenta o datos</a><a href="mailto:quilterrier.dev@gmail.com">quilterrier.dev@gmail.com</a></nav>© 2026 Quilterrier</div></footer></body></html>
